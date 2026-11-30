@@ -31,3 +31,6 @@
 
 ## 8th Mock Exam Result - Nov 29, 2026 - FAILED
 - 59/90 =  65.5%
+
+## 9th Mock Exam Result - Nov 30, 2026 - FAILED
+- 60/90
