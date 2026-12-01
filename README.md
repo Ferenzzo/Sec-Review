@@ -35,7 +35,7 @@
 - 59/90 =  65.5%
 
 ## 9th Mock Exam Result - Nov 30, 2026 - FAILED
-- 60/90
+- 60/90 = 66%
 
 ## 10th Mock Exam Result = Dec 1, 2026 - FAILED
 - 63/90 = 70%
