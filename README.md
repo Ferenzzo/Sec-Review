@@ -39,3 +39,6 @@
 
 ## 10th Mock Exam Result = Dec 1, 2026 - FAILED
 - 63/90 = 70%
+
+## 11th Mock Exam Result = Dec. 2, 2026 - FAILED
+- 63/90
