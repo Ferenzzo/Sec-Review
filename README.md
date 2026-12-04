@@ -45,3 +45,5 @@
 
 ## 12th Mock Exam Result Dec. 3,2026 - FAILED
 - 63/90
+## 13th Mock Exam Result Dec. 4,2026 - FAILED
+- 64/90
